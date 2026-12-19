@@ -1,5 +1,6 @@
 # The Mythical Person-Month
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/chicks-net/mythical_person_month/badge)](https://scorecard.dev/viewer/?uri=github.com/chicks-net/mythical_person_month)
 ![GitHub Issues](https://img.shields.io/github/issues/chicks-net/mythical_person_month)
 ![GitHub Pull Requests](https://img.shields.io/github/issues-pr/chicks-net/mythical_person_month)
 ![GitHub License](https://img.shields.io/github/license/chicks-net/mythical_person_month)
